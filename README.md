@@ -26,8 +26,8 @@ This repository provides the analytical datasets and IBM SPSS Modeler workflow u
 | RX | Regularity of activity |
 | TX | Total number of activities |
 | AY | Average meal amount |
-| TY | Total number of meals |
 | RY | Regularity of meals |
+| TY | Total number of meals |
 | A1 | Compulsory course score |
 | A2 | Optional course score |
 
