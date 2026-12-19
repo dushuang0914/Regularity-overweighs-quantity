@@ -15,7 +15,7 @@ The dataset and workflow are provided to support examination and replication of 
 
 ## Software requirements
 
-IBM SPSS Modeler Version 18.0 is required to open the `.str` workflow file.
+IBM SPSS Modeler 18.0 is required to open the `.str` workflow file.
 
 The exact software version, data input paths, preprocessing requirements, and analysis settings should be documented before public release.
 
