@@ -4,8 +4,8 @@ This repository provides supporting research materials for the manuscript *Regul
 
 ## Repository contents
 
-- **Research dataset (.xlsx):** The dataset used for the reported analyses, subject to institutional data-sharing and privacy requirements.
-- **IBM SPSS Modeler workflow (.str):** The analytical workflow used for the corresponding machine learning analyses.
+- **Research dataset (CHAID.xlsx):** The dataset used for the reported analyses, subject to institutional data-sharing and privacy requirements.
+- **IBM SPSS Modeler workflow (CHAID.str):** The analytical workflow used for the corresponding machine learning analyses.
 
 ## Reproducibility
 
