@@ -1,6 +1,9 @@
 # Regularity Overweighs Quantity
 
 This repository provides supporting research materials for the manuscript *Regularity Overweighs Quantity: Predicting Academic Performance of College Students by Mining Exercise and Meal Data*, submitted to BMC Public Health.
+This repository provides the analytical datasets and IBM SPSS Modeler workflow to facilitate the reproducibility and independent verification of the CHAID regression analyses reported in this study.
+
+The workflow includes data input, variable specification, decision tree modelling, model scoring, and automated calculation of regression performance metrics.
 
 ## Repository contents
 
@@ -42,12 +45,35 @@ The CHAID regression models use the following settings:
 
 All six behavioural indicators are included as input variables. Academic performance is treated as a continuous target variable.
 
+
+### Model performance evaluation
+
+The embedded evaluation script calculates four regression performance metrics by comparing observed academic scores with the corresponding model predictions.
+
+| Metric | Full name | Interpretation |
+|--------|-----------|----------------|
+| MSE | Mean Squared Error | Average squared prediction error |
+| RMSE | Root Mean Squared Error | Square root of the mean squared prediction error |
+| MAE | Mean Absolute Error | Average absolute prediction error |
+| R² | Coefficient of Determination | Proportion of variation explained relative to a mean-only baseline |
+
+The workflow is designed to generate two performance evaluation tables.
+
+| Output | Description |
+|--------|-------------|
+| A1 Metrics | Evaluation of compulsory course performance |
+| A2 Metrics | Evaluation of optional course performance |
+
+Double-click A1 and A2 Metrics node, and click "Run" button. Each output table contains the valid sample size (N), MSE, RMSE, MAE, and R². 
+
 ### Scope of reproducibility
 
-The provided workflow covers the CHAID regression analyses for compulsory and optional course performance. The classification analyses conducted using Orange Data Mining are outside the scope of this workflow.
+The provided workflow supports the inspection and evaluation of the saved CHAID regression models.
 
+When the original model-development datasets are used for scoring, the resulting metrics represent in-sample model performance.
 
 A licensed installation of IBM SPSS Modeler is required to execute the workflow. Compatibility with other software versions has not been independently verified.
+
 ## Software requirements
 
 IBM SPSS Modeler 18.0 is required to open the `.str` workflow file.
