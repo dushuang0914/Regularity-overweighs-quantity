@@ -10,6 +10,9 @@ The workflow includes data input, variable specification, decision tree modellin
 - **Research dataset (CHAID.xlsx):** The dataset used for the reported analyses, subject to institutional data-sharing and privacy requirements.
 - **IBM SPSS Modeler workflow (CHAID.str):** The analytical workflow used for the corresponding machine learning analyses.
 
+<img width="583" height="535" alt="image" src="https://github.com/user-attachments/assets/757bcc67-436d-4107-becb-096b215cde44" />
+
+
 ## Reproducibility
 
 This repository provides the analytical datasets and IBM SPSS Modeler workflow used to examine the associations between physical activity, dietary behaviours, and academic performance among university students.
